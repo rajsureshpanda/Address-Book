@@ -1,0 +1,185 @@
+1. Project Title:  Address Book
+
+2. Name:          RAJ SURESH PANDA
+
+3. Start date:    03/11/2025
+
+4. End date:      12/11/2025
+
+5. Description:   
+                  A menu-driven C application for managing and organizing contact information efficiently.  
+                  This project demonstrates **structured programming concepts**, **modular design**, and **persistent data handling** using file I/O. 
+                  Address Book is a small application written in C language. It keeps track of names and telephone/mobile numbers and e-mail addresses. 
+                  It is a console-based application which uses standard I/O for adding and deleting contact names, phone numbers and e-mail addresses, 
+                  searching names and associated numbers and email addresses, updating numbers and email addresses, and deleting contacts.
+
+6. Features:  
+
+                  **Create Contact** — Add new contacts with validation to ensure unique phone numbers and email addresses.  
+                  **Search Contact** — Search by name, phone number, or email with case-insensitive and partial match support.  
+                  **Edit & Delete** — Modify or safely remove existing contact entries.  
+                  **List All Contacts** — Display all saved contacts in a structured table view.  
+                  **Persistent Storage** — Automatically saves all contact data to `contacts.csv` and loads it at startup.  
+                  **Input Validation** — Validates email format and mobile number before saving. 
+
+
+7. Project Structure: 
+
+| File Name | Description |
+|------------|-------------|
+| **main.c** | Contains the main menu loop and program control flow |
+| **contact.c / contact.h** | Defines structures and core functions for creating, searching, editing, and deleting contacts |
+| **file.c / file.h** | Handles file operations for saving/loading contact data from `contacts.csv` |
+| **populate.c / populate.h** | Provides sample contacts for initial testing |
+| **contacts.csv** | Stores all contact data persistently |
+| **documentation.txt** | Project documentation file |
+---
+
+Concepts Demonstrated  
+
+- Modular Programming in C  
+- File Handling (`fopen`, `fprintf`, `fscanf`, etc.)  
+- Data Management using Structures  
+- String Manipulation and Validation  
+- Menu-driven User Interface  
+- Persistent Data Storage 
+
+
+8. Sample inputs and outputs
+
+a. Create contact
+
+Sample input:
+
+Address Book Menu:  
+1. Create contact   
+2. Search contact   
+3. Edit contact     
+4. Delete contact   
+5. List all contacts
+6. Exit
+Enter your choice: 1
+Enter the Name : Vinay
+Enter the Mobile Number : 7678954678
+Enter the Email ID : vinay@gmail.com
+
+Sample output: 
+
+---Successfully Saved the Contact---
+
+b. Search contact
+
+Sample input:
+
+Enter your choice: 2
+
+Search by:
+1. Name.
+2. Mobile Number.
+3. Email ID.
+Enter the option : 1
+Enter the Name : Vinay
+   
+
+Sample output: 
+
+        ---------------------------------------------------------------------------------
+        |       NAME            |       MOBILE NUMBER   |       EMAIL ID                |
+        ---------------------------------------------------------------------------------
+        |       Vinay           |       7678954678      |       vinay@gmail.com         |
+        ---------------------------------------------------------------------------------
+
+---1 Match Found---
+
+c. Edit Contact
+
+Enter your choice: 3
+
+Search by:
+1. Name.
+2. Mobile Number.
+3. Email ID.
+Enter the option : 1
+Enter the name : Vinay
+14.     Vinay   7678954678      vinay@gmail.com
+
+Which details you want to edit :
+1. Name.
+2. Mobile Number.
+3. Email ID.
+Select option : 2
+Enter New Number : 4567867876
+
+Sample output: 
+
+---Successfully Contact saved!---
+
+d. Delete Contact
+
+Sample input:
+
+Enter your choice: 4
+Search by:
+1. Name.
+2. Mobile Number.
+3. Email ID.
+Enter the option : 1
+Enter the Name : xcd
+15.     xcd     2323232323      rg@gmail.com
+
+---1 Match Found!---
+
+Do you want to delete ?
+Y -> Delete
+N -> Go back
+(Y/N) : y
+
+Sample output:
+---Successfully deleted the contact---
+
+e. List contacts
+Sample input:
+
+Enter your choice: 5
+
+Select sort criteria:
+1. Sort by name
+2. Sort by phone
+3. Sort by email
+Enter your choice: 1
+
+Sort by:
+1. Ascending order
+2. Descending order
+Enter the option : 1
+       
+
+Sample output: 
+
+        ---------------------------------------------------------------------------------
+        |       NAME            |       MOBILE NUMBER   |       EMAIL ID                |
+        ---------------------------------------------------------------------------------
+        |       Alice Smith     |       0987654321      |       alice@example.com       |
+        |       Bob Johnson     |       1112223333      |       bob@company.com         |
+        |       Carol White     |       4445556666      |       carol@company.com       |
+        |       David Brown     |       7778889999      |       david@example.com       |
+        |       Eve Davis       |       6665554444      |       eve@example.com         |
+        |       Frank Miller    |       3334445555      |       frank@example.com       |
+        |       Grace Wilson    |       2223334444      |       grace@example.com       |
+        |       Hannah Clark    |       5556667777      |       hannah@example.com      |
+        |       Ian Lewis       |       8889990000      |       ian@example.com         |
+        |       John Doe        |       1234567890      |       john@example.com        |
+        |       Naina           |       5676767765      |       naina@gmail.com         |
+        |       Raj             |       7353626334      |       raj@gmail.com           |
+        |       Ravi            |       7483477745      |       rsp@gmail.com           |
+        |       Ravi            |       9876543212      |       rv@gmail.com            |
+        |       Vinay           |       4567867876      |       vinay@gmail.com         |
+        ---------------------------------------------------------------------------------
+
+f. Save and Exit
+
+Sample input:
+Enter your choice: 6
+
+Sample output: 
+Saving and Exiting...
